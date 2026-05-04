@@ -1,0 +1,701 @@
+/**
+ * @name Zelda Wild Grove
+ * @version 1.0.0
+ * @description Forest green and golden video theme for ThemeVideoBackground.
+ * @author onyankopon
+ */
+
+:root {
+  --vc-video-bg: url("https://pub-7ce909753cd547d5a0159ca3b6031cdd.r2.dev/zelda-breath.3840x2160.mp4");
+  --j1c-video-bg: var(--vc-video-bg);
+  --vc-video-bg-id: "just1chat-wild-grove";
+  --j1c-video-bg-id: "just1chat-wild-grove";
+  --vc-video-bg-fit: cover;
+  --vc-video-bg-opacity: 1;
+  --vc-video-bg-z-index: 0;
+
+  --wild-bg-deep: 9, 22, 18;
+  --wild-bg-panel: 14, 34, 27;
+  --wild-bg-panel-2: 20, 48, 37;
+  --wild-border: 169, 219, 117;
+  --wild-glow: 124, 184, 84;
+  --wild-gold: 212, 178, 94;
+  --wild-cyan: 96, 207, 193;
+  --wild-coral: 255, 126, 148;
+  --message-hover: rgba(10, 24, 18, 0.22);
+
+  --background-primary: transparent;
+  --background-secondary: transparent;
+  --background-secondary-alt: transparent;
+  --background-tertiary: transparent;
+  --background-floating: rgba(4, 12, 9, 0.82);
+  --background-accent: transparent;
+  --background-base-lowest: transparent;
+  --background-base-lower: transparent;
+  --background-base-low: transparent;
+  --background-base-subtle: transparent;
+  --background-surface-high: transparent;
+  --background-surface-higher: transparent;
+  --background-surface-highest: transparent;
+  --background-modifier-hover: transparent;
+  --background-modifier-active: transparent;
+  --background-modifier-selected: transparent;
+  --background-modifier-accent: transparent;
+
+  --bg-base-primary: transparent;
+  --bg-base-secondary: transparent;
+  --bg-base-tertiary: transparent;
+  --bg-base-lowest: transparent;
+  --bg-base-lower: transparent;
+  --bg-base-low: transparent;
+  --bg-surface-overlay: rgba(4, 12, 9, 0.82);
+  --bg-surface-raised: rgba(8, 22, 15, 0.72);
+  --bg-mod-subtle: transparent;
+  --bg-mod-strong: transparent;
+  --bg-mod-faint: transparent;
+  --bg-overlay-chat: transparent;
+  --bg-overlay-floating: transparent;
+  --app-background-frame: transparent;
+  --app-background: transparent;
+
+  --modal-background: rgba(4, 12, 9, 0.84);
+  --modal-footer-background: rgba(2, 8, 6, 0.9);
+  --input-background: rgba(4, 12, 9, 0.62);
+  --channeltextarea-background: transparent;
+
+  --text-normal: #edf8df;
+  --text-muted: #aebfa8;
+  --text-link: #9fec5b;
+  --header-primary: #f5ffe7;
+  --header-secondary: #c8d9bd;
+  --interactive-normal: #d8e8c7;
+  --interactive-hover: #f4ffd6;
+  --interactive-active: #ffffff;
+  --interactive-muted: #7f9178;
+
+  --brand-500: #7fdc43;
+  --brand-560: #64bc33;
+  --brand-600: #4f982b;
+  --button-positive-background: rgba(4, 12, 9, 0.72);
+  --button-positive-background-hover: rgba(8, 22, 15, 0.82);
+  --button-positive-background-active: rgba(2, 8, 6, 0.9);
+  --button-danger-background: #d95e57;
+  --button-danger-background-hover: #eb746c;
+  --button-danger-background-active: #b94b45;
+
+  --scrollbar-thin-thumb: rgba(var(--wild-glow), 0.34);
+  --scrollbar-auto-thumb: rgba(var(--wild-glow), 0.34);
+  --scrollbar-auto-track: rgba(var(--wild-bg-deep), 0.28);
+}
+
+html,
+body,
+#app-mount {
+  background: transparent !important;
+}
+
+body {
+  color: var(--text-normal);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+#app-mount {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+#app-mount::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: transparent;
+}
+
+:where(
+  [class*="app_"],
+  [class*="appMount_"],
+  [class*="bg_"],
+  [class*="base_"],
+  [class*="content_"],
+  [class*="chat_"],
+  [class*="chatContent_"],
+  [class*="container_"],
+  [class*="page_"],
+  [class*="layers_"],
+  [class*="layer_"],
+  [class*="standardSidebarView_"]
+) {
+  background: transparent !important;
+}
+
+:where(
+  [class*="sidebar_"],
+  [class*="guilds_"],
+  [class*="panels_"],
+  [class*="members_"],
+  [class*="member_"],
+  [class*="privateChannels_"],
+  [class*="nowPlayingColumn_"],
+  [class*="containerDefault_"],
+  [class*="channelTextArea_"],
+  [class*="form_"],
+  [class*="messagesWrapper_"],
+  [class*="scroller_"],
+  [class*="peopleColumn_"],
+  [class*="shop_"],
+  [class*="sidebarRegion_"],
+  [class*="contentRegion_"]
+) {
+  background-color: transparent !important;
+}
+
+:where(
+  [class*="sidebar_"],
+  [class*="membersWrap_"],
+  [class*="nowPlayingColumn_"],
+  [class*="panels_"],
+  [class*="privateChannels_"],
+  [class*="container_"][class*="themed_"]
+) {
+  backdrop-filter: none;
+  border-color: transparent !important;
+}
+
+:where(
+  [class*="title_"],
+  [class*="toolbar_"],
+  [class*="header_"],
+  [class*="searchBar_"],
+  [class*="children_"],
+  [class*="themed_"]
+) {
+  background-color: transparent !important;
+  backdrop-filter: none;
+}
+
+:where(
+  [class*="message_"],
+  [class*="messageListItem_"]
+) {
+  background: transparent !important;
+  transition: background-color 0.18s ease, box-shadow 0.18s ease !important;
+}
+
+:where([class*="message_"]:hover) {
+  background-color: var(--message-hover) !important;
+  box-shadow: inset 2px 0 0 rgba(var(--wild-gold), 0.22) !important;
+}
+
+:where(
+  [class*="embed_"],
+  [class*="attachment_"],
+  [class*="wrapper_"][class*="cozy_"],
+  [class*="card_"],
+  [class*="itemCard_"]
+) {
+  background-color: transparent !important;
+  border: 1px solid rgba(var(--wild-border), 0.2) !important;
+  box-shadow: none !important;
+  backdrop-filter: none;
+}
+
+:where(
+  [class*="channelTextArea_"],
+  [class*="textArea_"],
+  [class*="slateTextArea_"],
+  [class*="scrollableContainer_"],
+  [class*="input_"]
+) {
+  background-color: transparent !important;
+  border-radius: 8px !important;
+}
+
+:where([class*="scrollableContainer_"]) {
+  border: 1px solid rgba(var(--wild-border), 0.18) !important;
+  box-shadow: 0 0 0 1px rgba(var(--wild-glow), 0.05), 0 10px 26px rgba(0, 0, 0, 0.18) !important;
+}
+
+:where(
+  button,
+  [role="button"],
+  [class*="button_"]
+) {
+  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+:where(
+  [class*="lookFilled_"][class*="colorBrand_"],
+  [class*="lookFilled_"][class*="colorGreen_"],
+  [class*="button_"][class*="colorBrand_"]
+) {
+  color: #dff8c8 !important;
+  background: rgba(4, 12, 9, 0.72) !important;
+  border: 1px solid rgba(127, 203, 83, 0.38) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24), inset 0 0 0 1px rgba(211, 236, 155, 0.05) !important;
+}
+
+:where(
+  [class*="lookFilled_"][class*="colorBrand_"]:hover,
+  [class*="lookFilled_"][class*="colorGreen_"]:hover,
+  [class*="button_"][class*="colorBrand_"]:hover
+) {
+  background: rgba(8, 22, 15, 0.84) !important;
+  border-color: rgba(155, 226, 94, 0.52) !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3), 0 0 18px rgba(127, 203, 83, 0.12) !important;
+  transform: translateY(-1px);
+}
+
+:where(
+  [class*="lookOutlined_"],
+  [class*="lookLink_"],
+  [class*="lookBlank_"]
+) {
+  color: #e8f7d8 !important;
+}
+
+:where(
+  [class*="lookOutlined_"]
+) {
+  border-color: rgba(var(--wild-border), 0.34) !important;
+  background: transparent !important;
+}
+
+:where(
+  [class*="lookOutlined_"]:hover,
+  [class*="lookBlank_"]:hover,
+  [class*="iconWrapper_"]:hover,
+  [class*="button_"]:hover
+) {
+  background-color: transparent !important;
+}
+
+:where(
+  [class*="selected_"],
+  [class*="modeSelected_"],
+  [aria-selected="true"]
+) {
+  background-color: transparent !important;
+  color: #fffbe6 !important;
+}
+
+:where(
+  [class*="link_"]:hover,
+  [class*="interactive_"]:hover,
+  [class*="clickable_"]:hover
+) {
+  background-color: transparent !important;
+}
+
+a,
+:where([class*="anchor_"]) {
+  color: rgb(var(--wild-glow)) !important;
+}
+
+:where([class*="mentioned_"]) {
+  background: transparent !important;
+}
+
+:where([class*="mentioned_"])::before {
+  background-color: rgb(var(--wild-gold)) !important;
+}
+
+:where([class*="numberBadge_"], [class*="baseShapeRound_"]) {
+  background: rgba(127, 203, 83, 0.92) !important;
+  color: #07120d !important;
+  box-shadow: 0 0 12px rgba(127, 203, 83, 0.32) !important;
+}
+
+:where([class*="unread_"], [class*="unreadPill_"]) {
+  background-color: rgba(127, 203, 83, 0.92) !important;
+  color: #07120d !important;
+}
+
+:where([class*="divider_"]) {
+  border-color: rgba(var(--wild-border), 0.16) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--wild-glow), 0.32) !important;
+  border-radius: 999px !important;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent !important;
+}
+
+/* Full transparency override for BetterDiscord/Discord surfaces. */
+:root,
+.theme-dark,
+.theme-light,
+.visual-refresh .theme-dark,
+.visual-refresh.theme-dark,
+.visual-refresh .theme-light,
+.visual-refresh.theme-light {
+  --app-bg: none !important;
+  --background-primary: transparent !important;
+  --background-secondary: transparent !important;
+  --background-secondary-alt: transparent !important;
+  --background-tertiary: transparent !important;
+  --background-floating: rgba(4, 12, 9, 0.82) !important;
+  --background-accent: transparent !important;
+  --background-base-lowest: transparent !important;
+  --background-base-lower: transparent !important;
+  --background-base-low: transparent !important;
+  --background-base-subtle: transparent !important;
+  --background-surface-high: transparent !important;
+  --background-surface-higher: transparent !important;
+  --background-surface-highest: transparent !important;
+  --background-modifier-hover: transparent !important;
+  --background-modifier-active: transparent !important;
+  --background-modifier-selected: transparent !important;
+  --background-modifier-accent: transparent !important;
+  --bg-base-primary: transparent !important;
+  --bg-base-secondary: transparent !important;
+  --bg-base-tertiary: transparent !important;
+  --bg-base-lowest: transparent !important;
+  --bg-base-lower: transparent !important;
+  --bg-base-low: transparent !important;
+  --bg-surface-overlay: rgba(4, 12, 9, 0.82) !important;
+  --bg-surface-raised: rgba(8, 22, 15, 0.72) !important;
+  --bg-mod-subtle: transparent !important;
+  --bg-mod-strong: transparent !important;
+  --bg-mod-faint: transparent !important;
+  --bg-overlay-chat: transparent !important;
+  --bg-overlay-floating: rgba(4, 12, 9, 0.82) !important;
+  --app-background-frame: transparent !important;
+  --app-background: transparent !important;
+  --modal-background: rgba(4, 12, 9, 0.84) !important;
+  --modal-footer-background: rgba(2, 8, 6, 0.9) !important;
+  --input-background: rgba(4, 12, 9, 0.62) !important;
+  --channeltextarea-background: transparent !important;
+}
+
+html,
+body,
+#app-mount,
+.appMount__51fd7,
+.appMount-2yBXZl,
+.app__160d8,
+.bg__960e4,
+.container_a2f514,
+.layers__160d8,
+.layer__960e4,
+.baseLayer__960e4,
+.base_c48ade,
+.content_c48ade,
+.chat_f75fb0,
+.chatContent_f75fb0,
+.container__2637a,
+.container__9293f,
+.privateChannels_e6b769,
+.membersWrap_c8ffbb,
+.members_c8ffbb,
+.peopleColumn__133bf,
+.nowPlayingColumn__133bf,
+.applicationStore_f07d62,
+.shop__08415,
+.contentRegion__23e6b,
+.sidebarRegion__23e6b,
+.standardSidebarView__23e6b,
+.contentRegionScroller__23e6b,
+.sidebarRegionScroller__23e6b,
+.sidebar_c48ade,
+.sidebarList_c48ade,
+.guilds_c48ade,
+.panels_c48ade,
+.page_c48ade,
+.container_e131a9,
+.container__37e49,
+.activityPanel__5e434,
+.wrapper__1405b,
+.callContainer_cb9592,
+.root_bfe55a,
+.tile__2f4f7,
+.tileContainer__71eb2,
+.videoControls_bfe55a,
+.controlSection_bfe55a,
+.gradientContainer_bfe55a,
+.wrapper_cb9592,
+.minimum_cb9592,
+.callContainer__722ff,
+.videoControls__11d85,
+.controlSection__11d85,
+.gradientContainer__11d85,
+.wrapper__6bf2d,
+.root__6bf2d,
+.form_f75fb0,
+.channelTextArea_f75fb0,
+.scrollableContainer__74017,
+.messagesWrapper__36d07,
+.scroller__36d07,
+.scrollerInner__36d07,
+.emptyChannelIcon__00de6,
+.membersGroup_c8ffbb,
+.member_c8ffbb,
+.itemCard__7e549,
+.card__39ec2,
+.embed__623de,
+.attachment__0ccae,
+.reaction__23977,
+.wrapper_f7ecac,
+.container__9271d,
+.searchResultsWrap_a9e706,
+.searchHeader_f3b986,
+.searchResult__02a39,
+[class*="appMount"],
+[class*="app_"],
+[class*="bg_"],
+[class*="layers"],
+[class*="layer_"],
+[class*="baseLayer"],
+[class*="base_"],
+[class*="content_"],
+[class*="chat_"],
+[class*="chatContent"],
+[class*="container_"],
+[class*="container__2637a"],
+[class*="container__9293f"],
+[class*="privateChannels"],
+[class*="membersWrap"],
+[class*="members_"],
+[class*="peopleColumn"],
+[class*="nowPlayingColumn"],
+[class*="applicationStore"],
+[class*="shop_"],
+[class*="standardSidebarView"],
+[class*="contentRegion"],
+[class*="sidebarRegion"],
+[class*="sidebar_"],
+[class*="sidebarList"],
+[class*="guilds_"],
+[class*="panels_"],
+[class*="page_"],
+[class*="activityPanel"],
+[class*="callContainer"],
+[class*="videoControls"],
+[class*="controlSection"],
+[class*="gradientContainer"],
+[class*="tile_"],
+[class*="tileContainer"],
+[class*="videoWrapper"],
+[class*="voiceCallWrapper"],
+[class*="call_"],
+[class*="voice_"],
+[class*="form_"],
+[class*="channelTextArea"],
+[class*="scrollableContainer"],
+[class*="messagesWrapper"],
+[class*="scroller_"],
+[class*="scrollerInner"],
+[class*="membersGroup"],
+[class*="member_"],
+[class*="itemCard"],
+[class*="card_"],
+[class*="embed_"],
+[class*="attachment_"],
+[class*="reaction_"],
+[class*="searchResultsWrap"],
+[class*="searchHeader"],
+[class*="searchResult"],
+[class*="outer_c48ade"],
+[class*="inner_c48ade"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Voice and call controls stay transparent, while their buttons use calmer colors. */
+:where(
+  .container_e131a9,
+  .container__37e49,
+  .activityPanel__5e434,
+  .wrapper__1405b,
+  .callContainer_cb9592,
+  .root_bfe55a,
+  .videoControls_bfe55a,
+  .controlSection_bfe55a,
+  .gradientContainer_bfe55a,
+  [class*="callContainer"],
+  [class*="videoControls"],
+  [class*="controlSection"],
+  [class*="gradientContainer"],
+  [class*="voiceCallWrapper"]
+) {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+:where(
+  .colorable_f1ceac,
+  .controlButton__1405b,
+  [class*="colorable_"],
+  [class*="controlButton_"]
+):not([class*="disconnect"]):not([class*="red"]) {
+  background: rgba(4, 12, 9, 0.64) !important;
+  background-color: rgba(4, 12, 9, 0.64) !important;
+  border: 1px solid rgba(127, 203, 83, 0.32) !important;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22) !important;
+  color: #dff8c8 !important;
+}
+
+:where(
+  .colorable_f1ceac:hover,
+  .controlButton__1405b:hover,
+  [class*="colorable_"]:hover,
+  [class*="controlButton_"]:hover
+):not([class*="disconnect"]):not([class*="red"]) {
+  background: rgba(8, 22, 15, 0.78) !important;
+  background-color: rgba(8, 22, 15, 0.78) !important;
+  border-color: rgba(155, 226, 94, 0.48) !important;
+}
+
+:where(
+  .colorable_f1ceac.disconnect_f1ceac,
+  [class*="disconnect"],
+  [class*="red"]
+) {
+  background: rgba(150, 62, 54, 0.68) !important;
+  background-color: rgba(150, 62, 54, 0.68) !important;
+  box-shadow: 0 8px 18px rgba(70, 18, 16, 0.2) !important;
+}
+
+:where(
+  [class*="lookFilled_"][class*="colorBrand_"],
+  [class*="lookFilled_"][class*="colorGreen_"],
+  [class*="button_"][class*="colorBrand_"]
+) {
+  background: rgba(4, 12, 9, 0.72) !important;
+  color: #dff8c8 !important;
+  border-color: rgba(127, 203, 83, 0.38) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24), inset 0 0 0 1px rgba(211, 236, 155, 0.05) !important;
+}
+
+:where(
+  [class*="lookFilled_"][class*="colorBrand_"]:hover,
+  [class*="lookFilled_"][class*="colorGreen_"]:hover,
+  [class*="button_"][class*="colorBrand_"]:hover
+) {
+  background: rgba(8, 22, 15, 0.84) !important;
+  border-color: rgba(155, 226, 94, 0.52) !important;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3), 0 0 18px rgba(127, 203, 83, 0.12) !important;
+}
+
+/* Keep floating UI readable: notifications, menus, popouts and modals should not be fully transparent. */
+:is(
+  .bd-toast,
+  .bd-notice,
+  [class*="toast"],
+  [class*="notice"],
+  [class*="notification"],
+  [class*="menu_"],
+  [class*="submenu_"],
+  [class*="popout_"],
+  [class*="userPopout"],
+  [class*="root_"][class*="modal"],
+  [class*="modal_"],
+  [class*="footer_"]
+) {
+  background: rgba(4, 12, 9, 0.84) !important;
+  background-color: rgba(4, 12, 9, 0.84) !important;
+  background-image: none !important;
+  border-color: rgba(127, 203, 83, 0.28) !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34) !important;
+  backdrop-filter: blur(10px) saturate(1.05) !important;
+}
+
+:is(
+  [class*="footer_"],
+  [class*="modalFooter"],
+  [class*="root_"][class*="modal"] [class*="footer"]
+) {
+  background: rgba(2, 8, 6, 0.9) !important;
+  background-color: rgba(2, 8, 6, 0.9) !important;
+}
+
+/* Message hover must stay after the full transparency block. */
+:is(
+  .message-2CShn3,
+  .message__5126c,
+  .message_d5deea,
+  .cozyMessage__5126c,
+  .cozyMessage_d5deea,
+  [class*="message_"][class*="cozyMessage_"],
+  [class*="message_"]
+) {
+  transition: background-color 0.18s ease, box-shadow 0.18s ease !important;
+}
+
+:is(
+  .message-2CShn3:hover,
+  .message__5126c:hover,
+  .message_d5deea:hover,
+  .cozyMessage__5126c:hover,
+  .cozyMessage_d5deea:hover,
+  [class*="message_"][class*="cozyMessage_"]:hover,
+  [class*="message_"]:hover
+) {
+  background: rgba(10, 24, 18, 0.24) !important;
+  background-color: rgba(10, 24, 18, 0.24) !important;
+  background-image: none !important;
+  box-shadow: inset 2px 0 0 rgba(212, 178, 94, 0.24) !important;
+}
+
+/* Server badges: unread, notification count, voice, stream and live indicators. */
+:is(
+  [class*="lowerBadge_"],
+  [class*="upperBadge_"],
+  [class*="iconBadge_"],
+  [class*="guildIconBadge_"],
+  [class*="numberBadge_"],
+  [class*="baseShapeRound_"],
+  [class*="unreadPill_"],
+  [class*="unread_"]
+) {
+  background: rgba(127, 203, 83, 0.94) !important;
+  background-color: rgba(127, 203, 83, 0.94) !important;
+  color: #07120d !important;
+  border-color: rgba(215, 244, 166, 0.42) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 0 12px rgba(127, 203, 83, 0.34) !important;
+  min-width: 16px !important;
+  min-height: 16px !important;
+}
+
+:is(
+  [class*="lowerBadge_"],
+  [class*="upperBadge_"],
+  [class*="iconBadge_"],
+  [class*="guildIconBadge_"],
+  [class*="numberBadge_"],
+  [class*="baseShapeRound_"],
+  [class*="unreadPill_"]
+) :is(svg, path, rect, circle) {
+  color: #07120d !important;
+  fill: #07120d !important;
+  stroke: #07120d !important;
+}
+
+:is(
+  [class*="lowerBadge_"],
+  [class*="upperBadge_"],
+  [class*="iconBadge_"],
+  [class*="guildIconBadge_"]
+) :is(div, span) {
+  border-radius: 999px !important;
+}
