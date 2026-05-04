@@ -2,6 +2,10 @@
 
 Zelda Wild Grove is a BetterDiscord theme made for the ThemeVideoBackground plugin.
 
+## Preview
+
+https://github.com/onyankopon1602/zelda-wild-grove/raw/main/assets/zelda-wild-grove-demo.mp4
+
 ## Requirements
 
 - BetterDiscord
